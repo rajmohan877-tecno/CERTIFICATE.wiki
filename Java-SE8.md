@@ -13,9 +13,9 @@ Here are the key points regarding the keytool utility for managing certificates 
 
 **5.CERTIFICATE DISPLAY AND INFORMATION:** You can view detailed information about certificates stored in a keystore using 'keytool-printcert'. This command displays information such as certificate issuer, validity, serial number, and more.
 
-6.SSL/TLS CONFIGURATION: Keytool is often used in configuring SSL/TLS for securing connections in java applications. it's used to manage certificate and keys required for keys required for setting up secure communication channels.
+**6.SSL/TLS CONFIGURATION:** Keytool is often used in configuring SSL/TLS for securing connections in java applications. it's used to manage certificate and keys required for keys required for setting up secure communication channels.
 
-7.SECURITY CONSIDERATIONS:Proper management of certificates and keystore is critical for security. it's important to protect keystores with strong passwords and secure storage practices. regularly update and manage certificate to avoid security vulnerabilities.
+**7.SECURITY CONSIDERATIONS:**Proper management of certificates and keystore is critical for security. it's important to protect keystores with strong passwords and secure storage practices. regularly update and manage certificate to avoid security vulnerabilities.
 
 Remember, the usage of the keytool command involves various options and parameters, so referring to the official  java documentation or using keytool -help can provide detailed information  and guidance on its usage and available options.
 
